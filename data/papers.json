@@ -1,44 +1,53 @@
 [
   {
+    "category": "Peer-reviewed Publications",
     "title": "Weak Diffusion Priors Can Still Achieve Strong Inverse-Problem Performance",
-    "authors": "Jing Jia, Wei Yuan, Sifan Liu, Liyue Shen, Guanyang Wang",
-    "venue": "Preprint",
-    "year": "2026",
+    "authors": "Jing Jia †,⋄, Wei Yuan †, Sifan Liu, Liyue Shen, Guanyang Wang ⋄",
+    "venue": "ICML 2026 Spotlight (Top 2.2%)",
     "link": "https://arxiv.org/abs/2601.22443"
   },
   {
-    "title": "Balanced and Robust Multi-Treatment Experimental Designs via Randomized Differencing",
-    "authors": "Qing Chen, Jing Jia, Peng Zhang (Alphabetical)",
-    "venue": "AISTATS 2026",
-    "year": "2026",
-    "link": "https://openreview.net/forum?id=uKBcyB9ka5"
-  },
-  {
+    "category": "Peer-reviewed Publications",
     "title": "Antithetic Noise in Diffusion Models",
     "authors": "Jing Jia, Sifan Liu, Bowen Song, Wei Yuan, Liyue Shen, Guanyang Wang",
     "venue": "ICLR 2026",
-    "year": "2025",
-    "link": "https://jjia131.github.io/Antithetic-Noise-in-Diffusion-Models-page/"
+    "link": "https://arxiv.org/pdf/2506.06185",
+    "project_page": "https://jjia131.github.io/Antithetic-Noise-in-Diffusion-Models-page/"
   },
   {
-    "title": "Hallucinatory Image Tokens: A Training-free EAZY Approach to Detecting and Mitigating Object Hallucinations in LVLMs",
-    "authors": "Liwei Che, Tony Qingze Liu, Jing Jia, Weiyi Qin, Ruixiang Tang, Vladimir Pavlovic",
-    "venue": "ICCV 2025",
-    "year": "2025",
-    "link": "https://arxiv.org/abs/2503.07772"
+    "category": "Peer-reviewed Publications",
+    "title": "Balanced and Robust Multi-Treatment Experimental Designs via Randomized Differencing",
+    "authors": "Qing Chen, Jing Jia ⋆, Peng Zhang",
+    "venue": "AISTATS 2026",
+    "link": "https://openreview.net/forum?id=uKBcyB9ka5"
   },
   {
+    "category": "Peer-reviewed Publications",
     "title": "CCS: Controllable and Constrained Sampling with Diffusion Models via Initial Noise Perturbation",
     "authors": "Bowen Song, Zecheng Zhang, Zhaoxu Luo, Jason Hu, Wei Yuan, Jing Jia, Zhengxu Tang, Guanyang Wang, Liyue Shen",
     "venue": "NeurIPS 2025",
-    "year": "2025",
     "link": "https://arxiv.org/abs/2502.04670"
   },
   {
+    "category": "Peer-reviewed Publications",
+    "title": "EAZY: Eliminating Hallucinations in LVLMs by Zeroing out Hallucinatory Image Tokens",
+    "authors": "Liwei Che, Tony Qingze Liu, Jing Jia, Weiyi Qin, Ruixiang Tang, Vladimir Pavlovic",
+    "venue": "ICCV 2025",
+    "link": "https://arxiv.org/abs/2503.07772",
+    "project_page": "https://pseudoc18.github.io/eazyVLM/"
+  },
+  {
+    "category": "Peer-reviewed Publications",
     "title": "VCRS: A Novel Approach to Virtual Reality Cycling for Balance Rehabilitation",
-    "authors": "Jing Jia, Julianne D'Avirro Humphrey, Parth Darji, Binsheng Zhang, Yao Liu",
-    "venue": "Proceedings of the 1st ACM Workshop on Mobile Immersive Computing, Networking, and Systems",
-    "year": "2023",
+    "authors": "Jing Jia, Julianne D’Avirro Humphrey, Parth Darji, Binsheng Zhang, Yao Liu",
+    "venue": "ACM ImmerCom 2023",
     "link": "https://dl.acm.org/doi/10.1145/3615452.3617940"
+  },
+  {
+    "category": "Preprints",
+    "title": "Couple to Control: Joint Initial Noise Design in Diffusion Models",
+    "authors": "Jing Jia, Liyue Shen, Guanyang Wang",
+    "venue": "arXiv:2605.11311",
+    "link": "https://arxiv.org/abs/2605.11311"
   }
 ]

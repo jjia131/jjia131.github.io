@@ -15,23 +15,37 @@
   ],
   "experience": [
     {
-      "title": "Co-Founder, Robotics Engineer",
-      "organization": "WLKATA Robotics",
-      "location": "Hackensack, NJ",
-      "dates": "07/2021 – Present",
+      "title": "Research Scientist Intern",
+      "organization": "Adobe Research",
+      "location": "San Jose, CA",
+      "dates": "Summer 2026",
       "responsibilities": [
-        "Developed and tested software, firmware, and embedded systems for robotic arms, ensuring reliable and efficient operation",
-        "Authored curriculum aligned with educational standards, and maintained comprehensive operation documentation",
-        "Designed and refined experiments utilizing computer vision with OpenMV and YOLOv5",
-        "Conducted research on mixed reality for digital twin technology, Industry 4.0 and educational applications"
+        "Research foundation models for relational tabular data and causal reasoning, with applications in Adobe Experience Platform and Customer AI."
+      ]
+    },
+    {
+      "title": "Co-Founder & CTO",
+      "organization": "WLKATA Robotics, Wristline Inc.",
+      "location": "Hackensack, NJ",
+      "dates": "Jul 2021 – Present",
+      "responsibilities": [
+        "Co-founded the company and led its technology and product strategy, developing robotics and AI curricula for academic and industry audiences."
+      ]
+    },
+    {
+      "title": "Instructor, Robotics Summer Camp",
+      "organization": "Mayflower ASTEM Academy, CCNY",
+      "location": "New York, NY",
+      "dates": "Summers 2024 & 2025",
+      "responsibilities": [
+        "Designed and taught a multi-week program in AI, computer vision, and robotics, and mentored teams for the IEEE Micromouse competition."
       ]
     }
   ],
-  "interests": [
-    "Generative AI",
-    "Artificial Intelligence",
-    "Machine Learning",
-    "Human-Computer Interaction",
-    "Robotics"
+  "professional_services": [
+    {
+      "role": "Reviewer",
+      "venues": "NeurIPS (2026), ICML SPIGM Workshop (2026)"
+    }
   ]
 }

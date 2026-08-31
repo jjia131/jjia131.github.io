@@ -37,7 +37,7 @@
             <div>
                 <h1 class="text-3xl font-bold mb-2">Jing Jia</h1>
                 <p class="text-lg mb-4">
-                    I am a second-year Ph.D. student in the Department of Computer Science at Rutgers University, where
+                    I am a fourth-year Ph.D. student in the Department of Computer Science at Rutgers University, where
                     I am fortunate to be advised by
                     <a href="https://sites.google.com/site/pengzhang27182/" class="text-green-700 underline"
                         target="_blank">Professor Peng Zhang</a>
@@ -55,6 +55,10 @@
                     <a href="https://www.wlkata.com/" class="text-green-700 underline" target="_blank">WLKATA
                         Robotics</a>,
                     where we develop embodied AI robotics solutions for educational environments.
+                </p>
+                <p class="text-lg mb-4">
+                    <strong>Research Interests:</strong> Diffusion models and generative AI; tabular foundation models;
+                    causal inference.
                 </p>
                 <!-- Contact & Social -->
                 <div class="mt-6 space-y-3 text-lg">
@@ -86,7 +90,8 @@
         <!-- Papers -->
         <section id="papers">
             <h2 class="text-2xl font-bold mb-4 text-green-900">Papers</h2>
-            <ul id="papers-list" class="space-y-4 list-disc list-inside"></ul>
+            <p class="mb-5 text-sm text-gray-600">⋆ Alphabetical ordering &nbsp; † Equal contribution &nbsp; ⋄ Corresponding author</p>
+            <div id="papers-list" class="space-y-8"></div>
         </section>
 
         <hr class="border-t border-gray-300 my-12" />
@@ -121,32 +126,44 @@
             ]);
             // Papers
             const papersList = document.getElementById('papers-list');
-            papers.forEach(paper => {
-                const li = document.createElement('li');
-                li.innerHTML = `<strong>
+            const paperCategories = [...new Set(papers.map(paper => paper.category || 'Publications'))];
+            paperCategories.forEach(category => {
+                const section = document.createElement('div');
+                const heading = document.createElement('h3');
+                heading.className = 'text-xl font-semibold mb-3';
+                heading.textContent = category;
+                section.appendChild(heading);
+
+                const list = document.createElement('ul');
+                list.className = 'space-y-4 list-disc list-inside';
+                papers.filter(paper => (paper.category || 'Publications') === category).forEach(paper => {
+                    const li = document.createElement('li');
+                    li.innerHTML = `<strong>
                             ${paper.link
                         ? `<a href="${paper.link}" class="text-green-700 underline" target="_blank">${paper.title}</a>`
                         : paper.title}
+                            ${paper.project_page ? `<a href="${paper.project_page}" class="text-green-700 underline font-normal" target="_blank">[page]</a>` : ''}
                             </strong><br />
-                            <em>${paper.venue}</em>, ${paper.year}<br />
+                            <em>${paper.venue}</em><br />
                             <span class="text-sm text-gray-600">${paper.authors}</span>
                         `;
-                papersList.appendChild(li);
+                    list.appendChild(li);
+                });
+                section.appendChild(list);
+                papersList.appendChild(section);
             });
 
 
 
             // Teaching
             const teachingList = document.getElementById('teaching-list');
-            teaching.forEach(course => {
+            teaching.forEach(item => {
                 const li = document.createElement('li');
-                li.innerHTML = `<strong>
-                    <a href="${course.link}" class="text-green-700 underline" target="_blank">
-                      ${course.course}
-                    </a>
-                    (${course.role})
-                  </strong><br />
-                  ${course.semester} – ${course.institution}`;
+                li.className = 'list-none';
+                li.innerHTML = `<strong>${item.title}</strong> — ${item.institution}
+                    <ul class="mt-2 ml-6 space-y-1 list-disc">
+                        ${item.courses.map(course => `<li><a href="${course.link}" class="text-green-700 underline" target="_blank">${course.course}</a> (${course.semester})</li>`).join('')}
+                    </ul>`;
                 teachingList.appendChild(li);
             });
 
@@ -171,7 +188,7 @@
             // EXPERIENCE
             if (cv.experience) {
                 const section = document.createElement('div');
-                section.innerHTML = `<h3 class="text-xl font-semibold">Experience</h3>`;
+                section.innerHTML = `<h3 class="text-xl font-semibold">Professional Experience</h3>`;
                 cv.experience.forEach(item => {
                     const div = document.createElement('div');
                     div.className = "mb-4";
@@ -187,6 +204,15 @@
                     div.appendChild(ul);
                     section.appendChild(div);
                 });
+                cvContent.appendChild(section);
+            }
+
+            if (cv.professional_services) {
+                const section = document.createElement('div');
+                section.innerHTML = `<h3 class="text-xl font-semibold">Professional Services</h3>
+                    <ul class="list-disc list-inside mt-2 space-y-1">
+                        ${cv.professional_services.map(item => `<li><strong>${item.role}:</strong> ${item.venues}</li>`).join('')}
+                    </ul>`;
                 cvContent.appendChild(section);
             }
 
