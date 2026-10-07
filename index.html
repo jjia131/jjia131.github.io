@@ -16,27 +16,29 @@
 
 <body class="bg-white text-gray-800 font-sans">
     <!-- Top Navbar -->
-    <header
-        class="w-full bg-lime-600 text-white shadow-lg p-4 flex flex-col sm:flex-row items-center justify-between gap-4 fixed top-0 left-0 z-50">
-        <div class="text-xl font-bold">Jing Jia</div>
-        <nav class="flex flex-wrap gap-4 text-lg">
-            <a href="#about" class="hover:text-green-300">About</a>
-            <a href="#papers" class="hover:text-green-300">Papers</a>
-            <a href="#teaching" class="hover:text-green-300">Teaching</a>
-            <a href="#cv" class="hover:text-green-300">CV</a>
-        </nav>
+    <header class="w-full bg-white/95 border-b border-gray-200 fixed top-0 left-0 z-50">
+        <div class="max-w-6xl mx-auto px-5 md:px-8 py-4 flex flex-wrap items-center justify-between gap-3">
+            <div class="text-lg font-semibold text-green-900">Jing Jia</div>
+            <nav class="flex flex-wrap gap-5 text-sm sm:text-base font-medium text-gray-700">
+                <a href="#about" class="hover:text-green-700">About</a>
+                <a href="#experience" class="hover:text-green-700">Experience</a>
+                <a href="#papers" class="hover:text-green-700">Papers</a>
+                <a href="#service" class="hover:text-green-700">Service</a>
+                <a href="assets/Jing_Jia_CV.pdf" class="hover:text-green-700" target="_blank" rel="noopener noreferrer">CV</a>
+            </nav>
+        </div>
     </header>
 
 
     <!-- Main -->
-    <main class="mx-auto pt-32 px-4 md:px-8 max-w-4xl">
+    <main class="mx-auto pt-28 px-5 md:px-8 max-w-6xl">
         <!-- About -->
-        <section id="about" class="flex flex-col items-center text-left sm:flex-row sm:items-start gap-8">
+        <section id="about" class="flex flex-col items-start sm:flex-row gap-8 md:gap-12">
             <img src="assets/profile.jpeg" alt="Profile picture"
-                class="w-40 h-40 object-cover rounded-full shadow-md" />
-            <div>
-                <h1 class="text-3xl font-bold mb-2">Jing Jia</h1>
-                <p class="text-lg mb-4">
+                class="w-40 h-40 md:w-44 md:h-44 object-cover rounded-full shrink-0" />
+            <div class="max-w-3xl">
+                <h1 class="text-3xl font-semibold mb-4 text-gray-900">Jing Jia</h1>
+                <p class="text-base leading-relaxed mb-4">
                     I am a fourth-year Ph.D. student in the Department of Computer Science at Rutgers University, where
                     I am fortunate to be advised by
                     <a href="https://sites.google.com/site/pengzhang27182/" class="text-green-700 underline"
@@ -45,24 +47,24 @@
                     <a href="https://guanyangwang.github.io/" class="text-green-700 underline" target="_blank">Professor
                         Guanyang Wang</a>.
                 </p>
-                <p class="text-lg mb-4">
+                <p class="text-base leading-relaxed mb-4">
                     My current research focuses on generative models, with a growing interest in posterior sampling
                     methods. Broadly, I am fascinated by machine learning theory and its applications in intelligent
                     systems.
                 </p>
-                <p class="text-lg mb-4">
+                <p class="text-base leading-relaxed mb-4">
                     I am also passionate about robotics and education. I am the co-founder of
                     <a href="https://www.wlkata.com/" class="text-green-700 underline" target="_blank">WLKATA
                         Robotics</a>,
                     where we develop embodied AI robotics solutions for educational environments.
                 </p>
-                <p class="text-lg mb-4">
+                <p class="text-base leading-relaxed mb-4">
                     <strong>Research Interests:</strong> Diffusion models and generative AI; tabular foundation models;
                     causal inference.
                 </p>
                 <!-- Contact & Social -->
-                <div class="mt-6 space-y-3 text-lg">
-                    <h3 class="text-xl font-semibold text-green-900">Contact & Social</h3>
+                <div class="mt-6 space-y-3 text-base">
+                    <h3 class="text-base font-semibold text-green-900">Contact & Social</h3>
                     <p>Email:
                         <a href="mailto:jing.jia@rutgers.edu" class="text-green-700 underline hover:text-green-900">
                             jing.jia@rutgers.edu
@@ -85,29 +87,45 @@
             </div>
         </section>
 
-        <hr class="border-t border-gray-300 my-12" />
-        
+        <!-- Experience -->
+        <section id="experience" class="mt-12 border-t border-gray-200 pt-10">
+            <h2 class="text-xl font-semibold mb-6 text-green-900">Experience</h2>
+            <div class="space-y-8">
+                <div>
+                    <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                        <h3 class="text-lg font-semibold text-gray-900">Research Scientist Intern · Adobe Research</h3>
+                        <span class="text-sm text-gray-600">Summer 2026 · San Jose, CA</span>
+                    </div>
+                    <p class="mt-2 leading-relaxed max-w-4xl">Developed an automated feature engineering and aggregation pipeline that transforms relational tables for single-table foundation models, including TabPFN and TabICL, for Adobe Experience Platform and Customer AI.</p>
+                </div>
+                <div>
+                    <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                        <h3 class="text-lg font-semibold text-gray-900">Co-Founder &amp; CTO · <a href="https://www.wlkata.com/" class="text-green-700 underline" target="_blank" rel="noopener noreferrer">WLKATA Robotics</a></h3>
+                        <span class="text-sm text-gray-600">July 2021 – Present · Hackensack, NJ</span>
+                    </div>
+                    <p class="mt-2 leading-relaxed max-w-4xl">Led technology and product strategy, designed robotics and AI curricula, and wrote scripts, filmed, and produced product videos for the <a href="https://www.youtube.com/channel/UCrneaL8hjWUxmvFHinFEicw" class="text-green-700 underline" target="_blank" rel="noopener noreferrer">WLKATA YouTube channel</a>. A WLKATA <a href="https://www.youtube.com/watch?v=W-wJ-wGru6Q" class="text-green-700 underline" target="_blank" rel="noopener noreferrer">product video</a> has received more than 116,000 views.</p>
+                </div>
+            </div>
+        </section>
+
         <!-- Papers -->
-        <section id="papers">
-            <h2 class="text-2xl font-bold mb-4 text-green-900">Papers</h2>
-            <p class="mb-5 text-sm text-gray-600">⋆ Alphabetical ordering &nbsp; † Equal contribution &nbsp; ⋄ Corresponding author</p>
+        <section id="papers" class="mt-12 border-t border-gray-200 pt-10">
+            <h2 class="text-xl font-semibold mb-3 text-green-900">Papers</h2>
+            <p class="mb-6 text-sm text-gray-600">⋆ Alphabetical ordering &nbsp; † Equal contribution &nbsp; ⋄ Corresponding author</p>
             <div id="papers-list" class="space-y-8"></div>
         </section>
 
-        <hr class="border-t border-gray-300 my-12" />
-
-        <!-- Teaching -->
-        <section id="teaching">
-            <h2 class="text-2xl font-bold mb-4 text-green-900">Teaching</h2>
-            <ul id="teaching-list" class="space-y-4 list-disc list-inside"></ul>
+        <!-- Service -->
+        <section id="service" class="mt-12 border-t border-gray-200 pt-10 pb-16">
+            <h2 class="text-xl font-semibold mb-4 text-green-900">Service</h2>
+            <ul class="space-y-3">
+                <li>Reviewer, NeurIPS 2026, SPIGM Workshop at ICML 2026, and ICLR 2027</li>
+                <li>Upcoming judge, <a href="https://www.ieeeisaia.com/program/micromouse-competition"
+                        class="text-green-700 underline" target="_blank" rel="noopener noreferrer">2026 IEEE Montclair Micromouse Competition</a>,
+                    Montclair State University, October 10, 2026</li>
+            </ul>
         </section>
 
-        <hr class="border-t border-gray-300 my-12" />
-        <!-- CV -->
-        <section id="cv">
-            <h2 class="text-2xl font-bold mb-4 text-green-900">Curriculum Vitae</h2>
-            <div id="cv-content" class="space-y-6"></div>
-        </section>
     </main>
 
     <!-- Load and Populate Content -->
@@ -119,31 +137,25 @@
 
         async function populateSections() {
             // Load JSON data
-            const [papers, teaching, cv] = await Promise.all([
-                loadJSON('data/papers.json'),
-                loadJSON('data/teaching.json'),
-                loadJSON('data/cv.json')
-            ]);
+            const papers = await loadJSON('data/papers.json');
             // Papers
             const papersList = document.getElementById('papers-list');
             const paperCategories = [...new Set(papers.map(paper => paper.category || 'Publications'))];
             paperCategories.forEach(category => {
                 const section = document.createElement('div');
                 const heading = document.createElement('h3');
-                heading.className = 'text-xl font-semibold mb-3';
+                heading.className = 'text-base font-semibold text-gray-600 mb-3';
                 heading.textContent = category;
                 section.appendChild(heading);
 
                 const list = document.createElement('ul');
-                list.className = 'space-y-4 list-disc list-inside';
+                list.className = 'space-y-5';
                 papers.filter(paper => (paper.category || 'Publications') === category).forEach(paper => {
                     const li = document.createElement('li');
-                    li.innerHTML = `<strong>
-                            ${paper.link
-                        ? `<a href="${paper.link}" class="text-green-700 underline" target="_blank">${paper.title}</a>`
-                        : paper.title}
-                            ${paper.project_page ? `<a href="${paper.project_page}" class="text-green-700 underline font-normal" target="_blank">[page]</a>` : ''}
-                            </strong><br />
+                    li.className = 'leading-relaxed';
+                    li.innerHTML = `<strong class="font-semibold text-gray-900">${paper.title}</strong>
+                            ${paper.link ? `<a href="${paper.link}" class="text-green-700 underline" target="_blank" rel="noopener noreferrer">[${paper.link.includes('arxiv.org') ? 'arXiv' : 'paper'}]</a>` : ''}
+                            ${paper.project_page ? `<a href="${paper.project_page}" class="text-green-700 underline" target="_blank" rel="noopener noreferrer">[page]</a>` : ''}<br />
                             <em>${paper.venue}</em><br />
                             <span class="text-sm text-gray-600">${paper.authors}</span>
                         `;
@@ -154,79 +166,6 @@
             });
 
 
-
-            // Teaching
-            const teachingList = document.getElementById('teaching-list');
-            teaching.forEach(item => {
-                const li = document.createElement('li');
-                li.className = 'list-none';
-                li.innerHTML = `<strong>${item.title}</strong> — ${item.institution}
-                    <ul class="mt-2 ml-6 space-y-1 list-disc">
-                        ${item.courses.map(course => `<li><a href="${course.link}" class="text-green-700 underline" target="_blank">${course.course}</a> (${course.semester})</li>`).join('')}
-                    </ul>`;
-                teachingList.appendChild(li);
-            });
-
-            const cvContent = document.getElementById('cv-content');
-
-            // EDUCATION
-            if (cv.education) {
-                const section = document.createElement('div');
-                section.innerHTML = `<h3 class="text-xl font-semibold">Education</h3>`;
-                const list = document.createElement('ul');
-                list.className = "list-disc list-inside mt-2 space-y-2";
-                cv.education.forEach(item => {
-                    const li = document.createElement('li');
-                    li.innerHTML = `<strong>${item.degree}</strong>, ${item.institution} <br />
-                    <span class="text-sm text-gray-600">${item.dates} — GPA: ${item.gpa}</span>`;
-                    list.appendChild(li);
-                });
-                section.appendChild(list);
-                cvContent.appendChild(section);
-            }
-
-            // EXPERIENCE
-            if (cv.experience) {
-                const section = document.createElement('div');
-                section.innerHTML = `<h3 class="text-xl font-semibold">Professional Experience</h3>`;
-                cv.experience.forEach(item => {
-                    const div = document.createElement('div');
-                    div.className = "mb-4";
-                    div.innerHTML = `<p><strong>${item.title}</strong>, ${item.organization} — ${item.location}</p>
-                     <p class="text-sm text-gray-600">${item.dates}</p>`;
-                    const ul = document.createElement('ul');
-                    ul.className = "list-disc list-inside mt-1 space-y-1";
-                    item.responsibilities.forEach(res => {
-                        const li = document.createElement('li');
-                        li.textContent = res;
-                        ul.appendChild(li);
-                    });
-                    div.appendChild(ul);
-                    section.appendChild(div);
-                });
-                cvContent.appendChild(section);
-            }
-
-            if (cv.professional_services) {
-                const section = document.createElement('div');
-                section.innerHTML = `<h3 class="text-xl font-semibold">Professional Services</h3>
-                    <ul class="list-disc list-inside mt-2 space-y-1">
-                        ${cv.professional_services.map(item => `<li><strong>${item.role}:</strong> ${item.venues}</li>`).join('')}
-                    </ul>`;
-                cvContent.appendChild(section);
-            }
-
-            // INTERESTS, SKILLS, AWARDS (flat arrays)
-            ["interests", "skills", "awards"].forEach(key => {
-                if (cv[key]) {
-                    const section = document.createElement('div');
-                    section.innerHTML = `<h3 class="text-xl font-semibold">${key.charAt(0).toUpperCase() + key.slice(1)}</h3>
-                         <ul class="list-disc list-inside mt-2 space-y-1">
-                           ${cv[key].map(item => `<li>${item}</li>`).join('')}
-                         </ul>`;
-                    cvContent.appendChild(section);
-                }
-            });
 
         }
 

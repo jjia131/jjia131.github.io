@@ -4,14 +4,15 @@
     "title": "Weak Diffusion Priors Can Still Achieve Strong Inverse-Problem Performance",
     "authors": "Jing Jia †,⋄, Wei Yuan †, Sifan Liu, Liyue Shen, Guanyang Wang ⋄",
     "venue": "ICML 2026 Spotlight (Top 2.2%)",
-    "link": "https://arxiv.org/abs/2601.22443"
+    "link": "https://arxiv.org/abs/2601.22443",
+    "project_page": "https://jjia131.github.io/weak-diffusion-priors-inverse-problem/"
   },
   {
     "category": "Peer-reviewed Publications",
     "title": "Antithetic Noise in Diffusion Models",
     "authors": "Jing Jia, Sifan Liu, Bowen Song, Wei Yuan, Liyue Shen, Guanyang Wang",
     "venue": "ICLR 2026",
-    "link": "https://arxiv.org/pdf/2506.06185",
+    "link": "https://arxiv.org/abs/2506.06185",
     "project_page": "https://jjia131.github.io/Antithetic-Noise-in-Diffusion-Models-page/"
   },
   {
@@ -47,7 +48,14 @@
     "category": "Preprints",
     "title": "Couple to Control: Joint Initial Noise Design in Diffusion Models",
     "authors": "Jing Jia, Liyue Shen, Guanyang Wang",
-    "venue": "arXiv:2605.11311",
+    "venue": "arXiv:2605.11311 · Short abstract accepted by NeurIPS 2026 Women in Machine Learning (WiML) workshop",
     "link": "https://arxiv.org/abs/2605.11311"
+  },
+  {
+    "category": "Preprints",
+    "title": "Unlocking Few-Step Diffusion for Faithful Previews",
+    "authors": "Jing Jia ⋄, Sifan Liu, Guanyang Wang ⋄",
+    "venue": "arXiv:2609.34406",
+    "link": "https://arxiv.org/abs/2609.34406"
   }
 ]
