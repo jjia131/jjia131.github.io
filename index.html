@@ -11,18 +11,46 @@
             scroll-behavior: smooth;
             scroll-padding-top: 8rem;
         }
+
+        .with-preview {
+            display: grid;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .preview {
+            display: flex;
+            width: 100%;
+            max-width: 20rem;
+            overflow: hidden;
+            border: 1px solid #e5e7eb;
+            border-radius: 0.5rem;
+        }
+
+        .preview:hover, .preview:focus-visible {
+            border-color: #15803d;
+        }
+
+        @media (min-width: 768px) {
+            .with-preview {
+                grid-template-columns: minmax(0, 1fr) 15rem;
+                gap: 2rem;
+            }
+        }
     </style>
 </head>
 
 <body class="bg-white text-gray-800 font-sans">
     <!-- Top Navbar -->
-    <header class="w-full bg-white/95 border-b border-gray-200 fixed top-0 left-0 z-50">
+    <header class="w-full bg-white/95 border-b border-gray-200 sticky top-0 z-50">
         <div class="max-w-6xl mx-auto px-5 md:px-8 py-4 flex flex-wrap items-center justify-between gap-3">
             <div class="text-lg font-semibold text-green-900">Jing Jia</div>
-            <nav class="flex flex-wrap gap-5 text-sm sm:text-base font-medium text-gray-700">
+            <nav class="flex flex-wrap gap-x-4 gap-y-2 text-sm sm:text-base font-medium text-gray-700">
                 <a href="#about" class="hover:text-green-700">About</a>
                 <a href="#experience" class="hover:text-green-700">Experience</a>
                 <a href="#papers" class="hover:text-green-700">Papers</a>
+                <a href="#awards" class="hover:text-green-700">Awards</a>
+                <a href="#talks" class="hover:text-green-700">Talks</a>
                 <a href="#service" class="hover:text-green-700">Service</a>
                 <a href="assets/Jing_Jia_CV.pdf" class="hover:text-green-700" target="_blank" rel="noopener noreferrer">CV</a>
             </nav>
@@ -31,7 +59,7 @@
 
 
     <!-- Main -->
-    <main class="mx-auto pt-28 px-5 md:px-8 max-w-6xl">
+    <main class="mx-auto pt-10 px-5 md:px-8 max-w-6xl">
         <!-- About -->
         <section id="about" class="flex flex-col items-start sm:flex-row gap-8 md:gap-12">
             <img src="assets/profile.jpeg" alt="Profile picture"
@@ -45,22 +73,16 @@
                         target="_blank">Professor Peng Zhang</a>
                     and
                     <a href="https://guanyangwang.github.io/" class="text-green-700 underline" target="_blank">Professor
-                        Guanyang Wang</a>.
+                        Guanyang Wang</a>. I expect to graduate in 2027.
                 </p>
                 <p class="text-base leading-relaxed mb-4">
-                    My current research focuses on generative models, with a growing interest in posterior sampling
-                    methods. Broadly, I am fascinated by machine learning theory and its applications in intelligent
-                    systems.
+                    I study how to make inference more efficient in diffusion and flow models, especially for
+                    inverse problems and image editing. I also work on tabular foundation models and causal inference.
                 </p>
                 <p class="text-base leading-relaxed mb-4">
-                    I am also passionate about robotics and education. I am the co-founder of
-                    <a href="https://www.wlkata.com/" class="text-green-700 underline" target="_blank">WLKATA
-                        Robotics</a>,
-                    where we develop embodied AI robotics solutions for educational environments.
-                </p>
-                <p class="text-base leading-relaxed mb-4">
-                    <strong>Research Interests:</strong> Diffusion models and generative AI; tabular foundation models;
-                    causal inference.
+                    I co-founded <a href="https://www.wlkata.com/" class="text-green-700 underline" target="_blank"
+                        rel="noopener noreferrer">WLKATA Robotics</a>, where I serve as CTO. We build robots and design
+                    curricula to help students learn robotics and AI.
                 </p>
                 <!-- Contact & Social -->
                 <div class="mt-6 space-y-3 text-base">
@@ -70,7 +92,9 @@
                             jing.jia@rutgers.edu
                         </a>
                     </p>
-                    <div class="flex gap-6 text-base">
+                    <div class="flex flex-wrap gap-6 text-base">
+                        <a href="https://github.com/jjia131" class="text-green-700 underline hover:text-green-900"
+                            target="_blank" rel="noopener noreferrer">GitHub</a>
                         <a href="https://www.linkedin.com/in/jing-jia-9843311b0/"
                             class="flex items-center gap-2 text-green-700 hover:text-green-900 underline"
                             target="_blank" title="LinkedIn">
@@ -96,7 +120,7 @@
                         <h3 class="text-lg font-semibold text-gray-900">Research Scientist Intern · Adobe Research</h3>
                         <span class="text-sm text-gray-600">Summer 2026 · San Jose, CA</span>
                     </div>
-                    <p class="mt-2 leading-relaxed max-w-4xl">Developed an automated feature engineering and aggregation pipeline that transforms relational tables for single-table foundation models, including TabPFN and TabICL, for Adobe Experience Platform and Customer AI.</p>
+                    <p class="mt-2 leading-relaxed max-w-4xl">I built a pipeline that automatically aggregates data from related tables and creates features for single-table foundation models such as TabPFN and TabICL. I submitted the work as an invention disclosure for Adobe Experience Platform and Customer AI.</p>
                 </div>
                 <div>
                     <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
@@ -104,6 +128,17 @@
                         <span class="text-sm text-gray-600">July 2021 – Present · Hackensack, NJ</span>
                     </div>
                     <p class="mt-2 leading-relaxed max-w-4xl">Led technology and product strategy, designed robotics and AI curricula, and wrote scripts, filmed, and produced product videos for the <a href="https://www.youtube.com/channel/UCrneaL8hjWUxmvFHinFEicw" class="text-green-700 underline" target="_blank" rel="noopener noreferrer">WLKATA YouTube channel</a>. A WLKATA <a href="https://www.youtube.com/watch?v=W-wJ-wGru6Q" class="text-green-700 underline" target="_blank" rel="noopener noreferrer">product video</a> has received more than 116,000 views.</p>
+                    <p class="mt-2 leading-relaxed max-w-4xl">Our WLKATA team attended
+                        <a href="https://www.careertechvision.com/2026/" class="text-green-700 underline" target="_blank" rel="noopener noreferrer">ACTE CareerTech VISION 2026</a>
+                        in New Orleans. We’ll be at <a href="https://www.ces.tech/" class="text-green-700 underline" target="_blank" rel="noopener noreferrer">CES 2027</a>
+                        in Las Vegas.</p>
+                </div>
+                <div>
+                    <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                        <h3 class="text-lg font-semibold text-gray-900">Robotics Summer Camp Instructor · Mayflower ASTEM Academy, CCNY</h3>
+                        <span class="text-sm text-gray-600">Summers 2024 &amp; 2025 · New York, NY</span>
+                    </div>
+                    <p class="mt-2 leading-relaxed max-w-4xl">I designed and taught a multi-week program in AI, computer vision, and robotics and mentored teams for the IEEE Micromouse competition.</p>
                 </div>
             </div>
         </section>
@@ -111,16 +146,40 @@
         <!-- Papers -->
         <section id="papers" class="mt-12 border-t border-gray-200 pt-10">
             <h2 class="text-xl font-semibold mb-3 text-green-900">Papers</h2>
-            <p class="mb-6 text-sm text-gray-600">⋆ Alphabetical ordering &nbsp; † Equal contribution &nbsp; ⋄ Corresponding author</p>
+            <p id="author-legend" class="mb-6 text-sm text-gray-600">⋆ Alphabetical ordering &nbsp; † Equal contribution &nbsp; ⋄ Corresponding author</p>
             <div id="papers-list" class="space-y-8"></div>
+        </section>
+
+        <section id="awards" class="mt-12 border-t border-gray-200 pt-10">
+            <h2 class="text-xl font-semibold mb-4 text-green-900">Honors &amp; Awards</h2>
+            <ul class="space-y-3">
+                <li><strong>2027</strong> · Travel Award, The Fast and the Curious III, University of Florida</li>
+                <li><strong>2026</strong> · ICML Spotlight, top 2.2% of 23,918 submissions</li>
+                <li><strong>2026</strong> · NeurIPS Top Main Reviewer</li>
+                <li><strong>2022–23</strong> · Hsiao Family Endowed Scholarship in Engineering</li>
+                <li><strong>2022–23</strong> · Elmer C. Easton Scholarship in Engineering</li>
+                <li><strong>2020–21</strong> · Ann Pihlman Neupauer Memorial Scholarship</li>
+            </ul>
+        </section>
+
+        <section id="talks" class="mt-12 border-t border-gray-200 pt-10">
+            <h2 class="text-xl font-semibold mb-4 text-green-900">Selected Talks &amp; Presentations</h2>
+            <ul class="space-y-3">
+                <li><strong>2027</strong> · The Fast and the Curious III: Mixing in Gainesville, University of Florida (upcoming)</li>
+                <li><strong>2026</strong> · Signal and Information Processing Seminar, Rutgers University, NJ</li>
+                <li><strong>2026</strong> · <em>From Automation to Intelligent Robots</em>, NYSTEC, NY</li>
+                <li><strong>2026</strong> · International Technology and Engineering Educators Association Annual Conference, VA</li>
+                <li><strong>2025</strong> · The Fast and the Curious II: MCMC in Action, University of Toronto, Canada</li>
+                <li><strong>2023</strong> · ImmerCom ’23, co-located with MobiCom, Madrid, Spain</li>
+            </ul>
         </section>
 
         <!-- Service -->
         <section id="service" class="mt-12 border-t border-gray-200 pt-10 pb-16">
             <h2 class="text-xl font-semibold mb-4 text-green-900">Service</h2>
             <ul class="space-y-3">
-                <li>Reviewer, NeurIPS 2026, SPIGM Workshop at ICML 2026, and ICLR 2027</li>
-                <li>Upcoming judge, <a href="https://www.ieeeisaia.com/program/micromouse-competition"
+                <li>Reviewer, ICLR 2027, NeurIPS 2026 (Top Main Reviewer), and the SPIGM Workshop at ICML 2026</li>
+                <li>Scheduled judge, <a href="https://www.ieeeisaia.com/program/micromouse-competition"
                         class="text-green-700 underline" target="_blank" rel="noopener noreferrer">2026 IEEE Montclair Micromouse Competition</a>,
                     Montclair State University, October 10, 2026</li>
             </ul>
@@ -128,11 +187,44 @@
 
     </main>
 
+    <template id="comfyui-plugin">
+            <div class="with-preview mt-3">
+                <div>
+                    <a href="https://github.com/jjia131/ComfyUI-CoupledInitialization"
+                        class="font-semibold text-green-700 underline" target="_blank" rel="noopener noreferrer">Coupled Initialization for ComfyUI</a>
+                    <p class="mt-2 leading-relaxed max-w-4xl">Our plugin helps creators generate more varied images in a single batch.
+                        It coordinates the initial noise across images without adding extra sampling steps.</p>
+                </div>
+                <a class="preview" href="https://github.com/jjia131/ComfyUI-CoupledInitialization"
+                    target="_blank" rel="noopener noreferrer" aria-label="View Coupled Initialization on GitHub">
+                    <img src="assets/thumbnails/reference.jpg" class="w-1/2" width="480" height="480" loading="lazy"
+                        alt="A blue whale above a hillside town at sunset" />
+                    <img src="assets/thumbnails/coupled.jpg" class="w-1/2" width="480" height="480" loading="lazy"
+                        alt="A second whale scene generated with coupled initialization" />
+                </a>
+            </div>
+    </template>
+
     <!-- Load and Populate Content -->
     <script>
         async function loadJSON(path) {
             const res = await fetch(path);
             return await res.json();
+        }
+
+        // Match visible symbol heights independently of the browser's math fonts.
+        const markerPaths = {
+            '⋆': 'M7 1 L8.6 5.1 L13 5.4 L9.6 8.2 L10.7 12.6 L7 10.2 L3.3 12.6 L4.4 8.2 L1 5.4 L5.4 5.1 Z',
+            '†': 'M7 1.5 V12.5 M3 5 H11',
+            '⋄': 'M7 1.2 L12 7 L7 12.8 L2 7 Z'
+        };
+
+        function authorMarker(symbol) {
+            return `<span class="sr-only">${symbol}</span><svg aria-hidden="true"
+                class="inline-block align-middle text-green-800" width="14" height="14" viewBox="0 0 14 14">
+                <path d="${markerPaths[symbol]}" fill="${symbol === '⋆' ? 'currentColor' : 'none'}"
+                    stroke="currentColor" stroke-width="${symbol === '⋆' ? 0.6 : 1.8}" stroke-linejoin="round" />
+            </svg>`;
         }
 
         async function populateSections() {
@@ -153,12 +245,33 @@
                 papers.filter(paper => (paper.category || 'Publications') === category).forEach(paper => {
                     const li = document.createElement('li');
                     li.className = 'leading-relaxed';
-                    li.innerHTML = `<strong class="font-semibold text-gray-900">${paper.title}</strong>
+                    const authors = paper.authors.replace(/ ([⋆†⋄](?:,[⋆†⋄])*)/g,
+                        (_, symbols) => `&nbsp;<span class="whitespace-nowrap">${symbols.replace(/[⋆†⋄]/g, authorMarker)}</span>`);
+                    li.innerHTML = `<div><strong class="font-semibold text-gray-900">${paper.title}</strong>
                             ${paper.link ? `<a href="${paper.link}" class="text-green-700 underline" target="_blank" rel="noopener noreferrer">[${paper.link.includes('arxiv.org') ? 'arXiv' : 'paper'}]</a>` : ''}
                             ${paper.project_page ? `<a href="${paper.project_page}" class="text-green-700 underline" target="_blank" rel="noopener noreferrer">[page]</a>` : ''}<br />
                             <em>${paper.venue}</em><br />
-                            <span class="text-sm text-gray-600">${paper.authors}</span>
+                            <span class="text-sm text-gray-600">${authors}</span></div>
                         `;
+                    if (paper.thumbnail && paper.project_page) {
+                        li.className += ' with-preview';
+                        const preview = document.createElement('a');
+                        preview.className = 'preview';
+                        preview.href = paper.project_page;
+                        preview.target = '_blank';
+                        preview.rel = 'noopener noreferrer';
+                        const image = document.createElement('img');
+                        image.className = 'w-full aspect-[5/2] object-cover object-left';
+                        image.alt = 'View project for ' + paper.title;
+                        image.loading = 'lazy';
+                        image.src = paper.thumbnail;
+                        preview.appendChild(image);
+                        li.appendChild(preview);
+                    }
+                    if (paper.plugin) {
+                        const plugin = document.getElementById(paper.plugin);
+                        li.appendChild(plugin.content.cloneNode(true));
+                    }
                     list.appendChild(li);
                 });
                 section.appendChild(list);
@@ -169,6 +282,8 @@
 
         }
 
+        const legend = document.getElementById('author-legend');
+        legend.innerHTML = legend.innerHTML.replace(/[⋆†⋄]/g, authorMarker);
         populateSections();
     </script>
 </body>

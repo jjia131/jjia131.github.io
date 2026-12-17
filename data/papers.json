@@ -1,10 +1,18 @@
 [
   {
     "category": "Peer-reviewed Publications",
+    "title": "Unlocking Few-Step Diffusion for Faithful Previews",
+    "authors": "Jing Jia ⋄, Sifan Liu, Guanyang Wang ⋄",
+    "venue": "ICLR 2027",
+    "link": "https://arxiv.org/abs/2609.34406"
+  },
+  {
+    "category": "Peer-reviewed Publications",
     "title": "Weak Diffusion Priors Can Still Achieve Strong Inverse-Problem Performance",
     "authors": "Jing Jia †,⋄, Wei Yuan †, Sifan Liu, Liyue Shen, Guanyang Wang ⋄",
     "venue": "ICML 2026 Spotlight (Top 2.2%)",
     "link": "https://arxiv.org/abs/2601.22443",
+    "thumbnail": "assets/thumbnails/weak.jpg",
     "project_page": "https://jjia131.github.io/weak-diffusion-priors-inverse-problem/"
   },
   {
@@ -13,6 +21,7 @@
     "authors": "Jing Jia, Sifan Liu, Bowen Song, Wei Yuan, Liyue Shen, Guanyang Wang",
     "venue": "ICLR 2026",
     "link": "https://arxiv.org/abs/2506.06185",
+    "thumbnail": "assets/thumbnails/noise.jpg",
     "project_page": "https://jjia131.github.io/Antithetic-Noise-in-Diffusion-Models-page/"
   },
   {
@@ -46,16 +55,24 @@
   },
   {
     "category": "Preprints",
-    "title": "Couple to Control: Joint Initial Noise Design in Diffusion Models",
-    "authors": "Jing Jia, Liyue Shen, Guanyang Wang",
-    "venue": "arXiv:2605.11311 · Short abstract accepted by NeurIPS 2026 Women in Machine Learning (WiML) workshop",
-    "link": "https://arxiv.org/abs/2605.11311"
+    "title": "Tabra Blends: Improving the Accuracy–Latency Trade-off with Complementary Tabular Models",
+    "authors": "Jing Jia ⋄, Guanyang Wang ⋄",
+    "venue": "arXiv:2611.32859",
+    "link": "https://arxiv.org/abs/2611.32859"
   },
   {
     "category": "Preprints",
-    "title": "Unlocking Few-Step Diffusion for Faithful Previews",
-    "authors": "Jing Jia ⋄, Sifan Liu, Guanyang Wang ⋄",
-    "venue": "arXiv:2609.34406",
-    "link": "https://arxiv.org/abs/2609.34406"
+    "title": "Couple to Control: Joint Initial Noise Design in Diffusion Models",
+    "authors": "Jing Jia ⋄, Liyue Shen, Guanyang Wang ⋄",
+    "venue": "arXiv:2605.11311 · Short abstract accepted by NeurIPS 2026 Women in Machine Learning (WiML) workshop",
+    "link": "https://arxiv.org/abs/2605.11311",
+    "plugin": "comfyui-plugin"
+  },
+  {
+    "category": "Preprints",
+    "title": "DoseSteer: Steering diffusion-based dose prediction models towards clinical targets via Dual-Response Guidance",
+    "authors": "Shupeng Cheng, Jing Jia, Jincheng Wu, Zhangyu Wang, Gao Wang, Maohe Jiang, Chi Xu, Feiyang Wang, Zhilei Liu Shen, Guanyang Wang, Ruishan Liu",
+    "venue": "arXiv:2611.33577",
+    "link": "https://arxiv.org/abs/2611.33577"
   }
 ]

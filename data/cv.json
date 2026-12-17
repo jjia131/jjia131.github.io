@@ -3,7 +3,7 @@
     {
       "degree": "Ph.D. in Computer Science",
       "institution": "Rutgers, The State University of New Jersey",
-      "dates": "09/2023 – Present",
+      "dates": "09/2023 – 2027 (expected)",
       "gpa": "4.00 / 4.00"
     },
     {
@@ -20,7 +20,7 @@
       "location": "San Jose, CA",
       "dates": "Summer 2026",
       "responsibilities": [
-        "Research foundation models for relational tabular data and causal reasoning, with applications in Adobe Experience Platform and Customer AI."
+        "I built a pipeline that automatically aggregates data from related tables and creates features for single-table foundation models such as TabPFN and TabICL. I submitted the work as an invention disclosure for Adobe Experience Platform and Customer AI."
       ]
     },
     {
@@ -29,7 +29,8 @@
       "location": "Hackensack, NJ",
       "dates": "Jul 2021 – Present",
       "responsibilities": [
-        "Co-founded the company and led its technology and product strategy, developing robotics and AI curricula for academic and industry audiences."
+        "Co-founded the company and led its technology and product strategy, developing robotics and AI curricula for academic and industry audiences.",
+        "Our WLKATA team attended ACTE CareerTech VISION 2026 in New Orleans. We’ll be at CES 2027 in Las Vegas."
       ]
     },
     {
@@ -45,7 +46,7 @@
   "professional_services": [
     {
       "role": "Reviewer",
-      "venues": "NeurIPS (2026), ICML SPIGM Workshop (2026)"
+      "venues": "ICLR (2027), NeurIPS (2026, Top Main Reviewer), ICML SPIGM Workshop (2026)"
     }
   ]
 }
